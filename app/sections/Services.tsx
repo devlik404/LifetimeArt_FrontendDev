@@ -8,7 +8,7 @@ const services = [
   {
     title: "Kitchens",
     image: "/kitchen.jpg",
-    icon: "/icons/iconkitchen.png",
+    icon: "/icons/iconKitchen.png",
     description:
       "At LifetimeArt, we design and build stunning kitchens tailored to your style and needs. Whether you’re after a sleek modern space or a classic, timeless look, our expert team delivers high-quality craftsmanship, functionality, and attention to detail to create the heart of your home.",
   },
