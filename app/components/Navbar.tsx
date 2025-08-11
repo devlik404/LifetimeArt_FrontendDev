@@ -34,7 +34,7 @@ export default function Navbar() {
         {/* Logo */}
         <div className="font-bold text-lg flex items-center gap-2">
           <Image
-            src="/logo.svg"
+            src="/Logo.svg"
             alt="LifetimeArt Logo"
             width={24}
             height={24}
@@ -72,7 +72,7 @@ export default function Navbar() {
           <div className="flex items-center justify-between">
             <div className="font-bold text-lg flex items-center gap-2">
                 <Image
-            src="/logo.svg"
+            src="/Logo.svg"
             alt="LifetimeArt Logo"
             width={24}
             height={24}

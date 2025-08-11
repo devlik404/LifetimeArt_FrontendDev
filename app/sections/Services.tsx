@@ -8,35 +8,41 @@ const services = [
   {
     title: "Kitchens",
     image: "/kitchen.jpg",
+    icon: "/icons/iconkitchen.png",
     description:
       "At LifetimeArt, we design and build stunning kitchens tailored to your style and needs. Whether you’re after a sleek modern space or a classic, timeless look, our expert team delivers high-quality craftsmanship, functionality, and attention to detail to create the heart of your home.",
   },
   {
     title: "Loft Conversions",
+    icon: "/icons/iconLoft.png",
     image: "/loft.png",
     description:
       "Transform your unused loft space into a beautiful, functional area. We specialize in creating loft conversions that add value, comfort, and space to your home.",
   },
   {
     title: "Bathrooms",
+    icon: "/icons/iconBatchroom.png",
     image: "/bathroom.png",
     description:
       "From luxurious spa-like bathrooms to sleek, modern designs, we provide complete bathroom renovation services tailored to your preferences.",
   },
   {
     title: "Extensions",
+    icon: "/icons/iconExtension.png",
     image: "/extension.png",
     description:
       "Expand your living space with our expertly designed and built home extensions, perfectly blending with your existing style.",
   },
   {
     title: "Restorations",
+    icon: "/icons/iconRestoration.png",
     image: "/restoration.png",
     description:
       "Preserve the charm of your property with our professional restoration services, bringing old spaces back to life.",
   },
   {
     title: "External Works",
+    icon: "/icons/iconeksternal.png",
     image: "/ekternal.png",
     description:
       "From driveways to outdoor living areas, we deliver high-quality external works to enhance your home's curb appeal.",
@@ -59,7 +65,7 @@ export default function Services() {
     // }
   }, [isManual]);
 
-  const handleClick = (i:any, isActive:any) => {
+  const handleClick = (i: any, isActive: any) => {
     setIsManual(true);
     setActiveIndex(isActive ? 0 : i);
   };
@@ -119,6 +125,13 @@ export default function Services() {
                     onClick={() => handleClick(i, isActive)}
                   >
                     <div className="flex items-center gap-3">
+                      {service.icon && (
+                        <img
+                          src={service.icon}
+                          alt={service.title}
+                          className="w-5 h-5 object-contain"
+                        />
+                      )}
                       <span className="text-lg font-semibold group-hover:text-blue-500 transition-colors">
                         {service.title}
                       </span>

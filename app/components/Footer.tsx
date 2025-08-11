@@ -7,7 +7,7 @@ const Footer = () => {
                     {/* Logo */}
                     <div className=" md:mb-0 flex gap-2 justify-center items-baseline ">
                          <Image
-                              src="/logo.svg"
+                              src="/Logo.svg"
                               alt="LifetimeArt Logo"
                               width={24}
                               height={24}
